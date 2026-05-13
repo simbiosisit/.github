@@ -1,0 +1,54 @@
+name: Requirement
+about: Capture a software requirement for SDD
+labels: [requirement]
+body:
+  - type: textarea
+    id: context
+    attributes:
+      label: Context
+      description: What problem or opportunity is being addressed?
+      placeholder: Describe the business or technical context.
+    validations:
+      required: true
+  - type: textarea
+    id: goal
+    attributes:
+      label: Goal
+      description: What should be true after this is implemented?
+      placeholder: State the desired outcome.
+    validations:
+      required: true
+  - type: textarea
+    id: scope
+    attributes:
+      label: Scope
+      description: What is included in this requirement?
+      placeholder: List the in-scope behavior.
+    validations:
+      required: true
+  - type: textarea
+    id: out_of_scope
+    attributes:
+      label: Out of scope
+      description: What is explicitly not included?
+      placeholder: List exclusions or non-goals.
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Acceptance criteria
+      description: How will we know this is done?
+      placeholder: Use bullet points for measurable criteria.
+    validations:
+      required: true
+  - type: textarea
+    id: risks
+    attributes:
+      label: Risks / dependencies
+      description: What could block or complicate delivery?
+      placeholder: Mention dependencies, assumptions, and risks.
+  - type: textarea
+    id: links
+    attributes:
+      label: Links
+      description: Related docs, screenshots, specs, or tickets.
+      placeholder: Paste any related references.
