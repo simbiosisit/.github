@@ -20,20 +20,9 @@ Simbiosis IT is an Argentine technology company specializing in IT consulting an
 - **IT Consulting** — Architecture, technology strategy, and advisory
 - **IT Staffing** — Team augmentation and professional placement
 
-## Tech Stack
-
-We design and build with:
-
-| Layer | Technologies |
-|---|---|
-| Backend | Java · Python · Node.js |
-| Frontend | React |
-| CI/CD | GitHub Actions |
-| Hosting | Cloudflare Pages |
-
 ## Connect
 
 | | |
 |---|---|
 | LinkedIn | [linkedin.com/company/simbiosisit](https://linkedin.com/company/simbiosisit) |
-| Website | [simbiosisit.com](https://simbiosisit.com) *(coming soon)* |
+| Website | [simbiosisit.com](https://simbiosisit.com) |
